@@ -4,24 +4,78 @@
     "type": "split",
     "children": [
       {
-        "id": "b8aff4f6809abfc8",
-        "type": "tabs",
+        "id": "2f921e88acaa363e",
+        "type": "split",
         "children": [
           {
-            "id": "6898a1a693c79e29",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/superpowers/specs/2026-04-18-llm-wiki-design.md",
-                "mode": "source",
-                "source": false
+            "id": "d1ae651422b41fa0",
+            "type": "tabs",
+            "dimension": 67.56944444444444,
+            "children": [
+              {
+                "id": "ff953a49fed2740f",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "wiki/AI/LLM/AI LLM 技术学习路线图.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "AI LLM 技术学习路线图"
+                }
               },
-              "icon": "lucide-file",
-              "title": "2026-04-18-llm-wiki-design"
-            }
+              {
+                "id": "8b41f5df5e203048",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "AI/LLM/提示词工程/提示词工程.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "提示词工程"
+                }
+              },
+              {
+                "id": "57fcda351c9a6bb8",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "关系图谱"
+                }
+              }
+            ],
+            "currentTab": 2
+          },
+          {
+            "id": "21779f51ebe9483d",
+            "type": "tabs",
+            "dimension": 32.43055555555556,
+            "children": [
+              {
+                "id": "df2f6e2ce0c98540",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "AI/LLM/提示词工程/提示词常用技巧/提供样本.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "提供样本"
+                }
+              }
+            ]
           }
-        ]
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -183,44 +237,51 @@
       "bases:新建数据库": false
     }
   },
-  "active": "6898a1a693c79e29",
+  "active": "57fcda351c9a6bb8",
   "lastOpenFiles": [
-    "docs/superpowers/plans/2026-04-18-llm-wiki-plan.md",
-    "wiki/AI/index.md",
-    "wiki/AI/MCP/MCP-Java-SDK.md",
-    "wiki/AI/MCP/index.md",
-    "wiki/AI/LLM/LLM-Wiki.md",
-    "欢迎.md",
+    "AI/LLM/提示词工程/防止Prompt攻击/防范/防范措施1-prompt拦截.md",
+    "AI/LLM/提示词工程/防止Prompt攻击/防范/防范措施 2-直接在输入中防御.md",
+    "AI/LLM/提示词工程/防止Prompt攻击/攻击方式2-Prompt注入.md",
+    "AI/LLM/提示词工程/防止Prompt攻击/攻击方式1-奶奶漏洞.md",
     "未命名.canvas",
-    "CLAUDE.md",
-    "README.md",
-    "log.md",
-    "wiki/业务/京东开放平台/非BBCC采购入库流程.md",
-    "wiki/业务/京东开放平台/京东开放平台.md",
-    "wiki/业务/京东开放平台/BBCC采购模式.md",
-    "wiki/业务/index.md",
-    "wiki/业务/京东开放平台",
-    "wiki/业务",
-    "wiki/AI/RAG",
-    "wiki/AI/MCP",
-    "wiki/AI/LLM",
-    "wiki/AI",
+    "AI/LLM/提示词工程/提示词高阶技巧/自洽性(Self-Consistency）.md",
+    "AI/LLM/提示词工程/提示词高阶技巧/形成框架.md",
+    "AI/LLM/提示词工程/提示词高阶技巧/思维树（Tree-of-thought，ToT).md",
+    "AI/LLM/提示词工程/提示词高阶技巧/思维链(Chain of Thoughts, CoT).md",
+    "AI/LLM/提示词工程/提示词高阶技巧/持续提升正确率.md",
+    "AI/LLM/提示词工程/提示词工程.md",
+    "AI/LLM/提示词工程/提示词项目案例.md",
+    "AI/LLM/提示词工程/提示词常用技巧/目标明确.md",
+    "wiki/AI/LLM/提示词工程/提示词常用技巧.md",
+    "wiki/AI/LLM/AI LLM 技术学习路线图.md",
+    "wiki/AI/LLM/提示词工程/什么是提示词工程.md",
+    "AI/机器学习.md",
+    "AI/LLM/提示词工程.md",
+    "未命名.md",
+    "未命名 1.canvas",
+    "未命名",
     "wiki/index.md",
-    "wiki/编程/Claude-Code/Auto-Loading-Skills.md",
-    "wiki/编程/Claude-Code/index.md",
-    "wiki/编程/微服务",
-    "wiki/编程/index.md",
-    "wiki/编程/Claude-Code",
-    "wiki/编程",
-    "sources/notes",
-    "sources/articles/mcp-java-sdk-guide.md",
-    "sources/articles/llm-wiki-karpathy.md",
-    "sources/articles/jd-非BBCC采购入库流程.md",
-    "sources/articles/jd-采购管理场景方案.md",
-    "sources/articles/jd-open-platform.md",
-    "sources/articles/jd-BBCC采购模式.md",
-    "sources/articles/create-auto-loading-claude-skills.md",
-    "docs/superpowers/specs/2026-04-18-llm-wiki-design.md",
-    "AI/LLM.md"
+    "AI/LLM/提示词工程/什么是提示词工程.md",
+    "wiki/AI/index.md",
+    "未命名 2.canvas",
+    "docs/superpowers/plans/2026-04-18-llm-wiki-plan.md",
+    "wiki/AI/LLM/提示词工程",
+    "AI/LLM/提示词工程/提示词工程指南",
+    "AI/LLM/提示词工程/未命名.md",
+    "Pasted image 20260426133313.png",
+    "Pasted image 20260426133125.png",
+    "AI/LLM/提示词工程/防止Prompt攻击/防范",
+    "Pasted image 20260426133032.png",
+    "Pasted image 20260426132843.png",
+    "AI/LLM/提示词工程/防止Prompt攻击",
+    "README.md",
+    "Pasted image 20260426132530.png",
+    "Pasted image 20260426132306.png",
+    "log.md",
+    "AI/LLM/提示词工程/提示词常用技巧",
+    "AI/LLM/提示词工程/提示词高阶技巧",
+    "AI/LLM/提示词工程",
+    "wiki/业务/京东开放平台",
+    "wiki/业务"
   ]
 }
