@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MaterialThemeProjectNewConfig">
+    <option name="metadata">
+      <MTProjectMetadataState>
+        <option name="migrated" value="true" />
+        <option name="pristineConfig" value="false" />
+        <option name="userId" value="3c2d70f:1954b9806ec:-7ffe" />
+      </MTProjectMetadataState>
+    </option>
+    <option name="titleBarState">
+      <MTProjectTitleBarConfigState>
+        <option name="overrideColor" value="false" />
+      </MTProjectTitleBarConfigState>
+    </option>
+  </component>
+  <component name="com.godfather1103.settings.AppSettings">
+    <option name="jiraJql" value="" />
+    <option name="jiraPassword" value="" />
+    <option name="jiraServer" value="" />
+    <option name="jiraUserName" value="" />
+    <option name="path" value="" />
+    <option name="selectedMode" value="1" />
+    <option name="templateProject" value="true" />
+    <option name="useSystemConfig" value="true" />
+  </component>
+</project>

@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "58c5cfc29bdb19ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "b8aff4f6809abfc8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6898a1a693c79e29",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/superpowers/specs/2026-04-18-llm-wiki-design.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-04-18-llm-wiki-design"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "122083153952f36d",
+    "type": "split",
+    "children": [
+      {
+        "id": "e5fe0762495fbcf1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c623b9db0a431a7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "2e81a914414ff222",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "02984221d27deaf4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4375f15443e9639d",
+    "type": "split",
+    "children": [
+      {
+        "id": "26c6cc5518c55bb5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "31b080e7104db0d7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/superpowers/specs/2026-04-18-llm-wiki-design.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "2026-04-18-llm-wiki-design 的反向链接列表"
+            }
+          },
+          {
+            "id": "e893ca3971f202fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/superpowers/specs/2026-04-18-llm-wiki-design.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "2026-04-18-llm-wiki-design 的出链列表"
+            }
+          },
+          {
+            "id": "d9d623d313e4f0a5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "225a03b0d036f952",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "e057bda4d9917f3d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/superpowers/specs/2026-04-18-llm-wiki-design.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2026-04-18-llm-wiki-design 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "6898a1a693c79e29",
+  "lastOpenFiles": [
+    "docs/superpowers/plans/2026-04-18-llm-wiki-plan.md",
+    "wiki/AI/index.md",
+    "wiki/AI/MCP/MCP-Java-SDK.md",
+    "wiki/AI/MCP/index.md",
+    "wiki/AI/LLM/LLM-Wiki.md",
+    "欢迎.md",
+    "未命名.canvas",
+    "CLAUDE.md",
+    "README.md",
+    "log.md",
+    "wiki/业务/京东开放平台/非BBCC采购入库流程.md",
+    "wiki/业务/京东开放平台/京东开放平台.md",
+    "wiki/业务/京东开放平台/BBCC采购模式.md",
+    "wiki/业务/index.md",
+    "wiki/业务/京东开放平台",
+    "wiki/业务",
+    "wiki/AI/RAG",
+    "wiki/AI/MCP",
+    "wiki/AI/LLM",
+    "wiki/AI",
+    "wiki/index.md",
+    "wiki/编程/Claude-Code/Auto-Loading-Skills.md",
+    "wiki/编程/Claude-Code/index.md",
+    "wiki/编程/微服务",
+    "wiki/编程/index.md",
+    "wiki/编程/Claude-Code",
+    "wiki/编程",
+    "sources/notes",
+    "sources/articles/mcp-java-sdk-guide.md",
+    "sources/articles/llm-wiki-karpathy.md",
+    "sources/articles/jd-非BBCC采购入库流程.md",
+    "sources/articles/jd-采购管理场景方案.md",
+    "sources/articles/jd-open-platform.md",
+    "sources/articles/jd-BBCC采购模式.md",
+    "sources/articles/create-auto-loading-claude-skills.md",
+    "docs/superpowers/specs/2026-04-18-llm-wiki-design.md",
+    "AI/LLM.md"
+  ]
+}
